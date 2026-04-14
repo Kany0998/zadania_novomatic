@@ -1,0 +1,8 @@
+[requires]
+cpp-httplib/0.14.3
+nlohmann_json/3.11.3
+gtest/1.14.0
+
+[generators]
+CMakeDeps
+CMakeToolchain

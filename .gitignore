@@ -1,0 +1,55 @@
+# ===== Build folders =====
+build/
+build-*/
+cmake-build-*/
+
+# ===== CMake =====
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# ===== Conan =====
+conanbuild/
+conaninfo.txt
+conan.lock
+conanbuildinfo.*
+conanrun.*
+*.log
+
+# ===== Binaries =====
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+
+# ===== Object files =====
+*.o
+*.obj
+*.a
+*.lib
+
+# ===== Debug / Release folders =====
+Debug/
+Release/
+
+# ===== Visual Studio =====
+.vs/
+*.vcxproj*
+*.sln
+*.user
+*.pdb
+
+# ===== CLion / IDEs =====
+.idea/
+*.iml
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+*.log
